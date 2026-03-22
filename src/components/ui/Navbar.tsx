@@ -21,12 +21,14 @@ export default function Navbar() {
         </ul>
       </div>
 
-      <div className="flex-none ml-4">
-        <div className="avatar placeholder">
-          <div className="bg-primary text-white rounded-full w-8">
-            <span className="text-sm">P</span>
-          </div>
-        </div>
+      {/* เพิ่มปุ่ม Sign In */}
+      <div className="flex-none ml-4 gap-2 flex">
+        <Link href="/signin" className="btn btn-ghost btn-sm">
+          เข้าสู่ระบบ
+        </Link>
+        <Link href="/signup" className="btn btn-primary btn-sm">
+          สมัครสมาชิก
+        </Link>
       </div>
     </div>
   );
